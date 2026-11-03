@@ -8,20 +8,20 @@ pnpm-debug.log*
 lerna-debug.log*
 
 # Dependencies
-**/node_modules
+node_modules
 
 # Build
-**/dist
+dist
 dist-ssr
 .vite
 *.tsbuildinfo
 
-# Enviroment
+# Environment
 .env
 .env.*
 *.local
 
-#Database
+# Database
 *.db
 *.db-journal
 
